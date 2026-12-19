@@ -1,0 +1,31 @@
+{
+  "item": {
+    "id": "com.hz12863.poemhigh",
+    "restype": "quick_app",
+    "name": "高中古诗词 10 Pro",
+    "description": "专为手环 10 Pro（336×480 圆角屏）适配的高中古诗词学习应用。按课本 5 册分组，收录 70 篇必背古诗词，支持逐篇阅读与课本目录浏览；字号与圆角安全区重新排版，返回带二次确认，防止误触退出；完全离线，不联网也能用。原作 Dreamqiu，设计参考无源流沙，由 hz12863 适配手环 10 Pro 并校对诗文。",
+    "preview": [
+      "media/prew1.png",
+      "media/prew2.png",
+      "media/prew3.png",
+      "media/prew4.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.jpg",
+    "author": [
+      {
+        "name": "hz12863",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmb10p": {
+      "version": "1.2.2",
+      "file_name": "downloads/com.hz12863.poemhigh.release.1.2.2.rpk",
+      "versionCode": 15
+    }
+  },
+  "ext": {}
+}
